@@ -19,7 +19,7 @@ int m =0;
 
             else
             nums[i] = neg[m++];
-        cout<<nums[i]<<" ";
+
         }
         return nums;
     }
